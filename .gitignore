@@ -1,0 +1,25 @@
+# Environment variables — NEVER commit API keys
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files — don't push scraped data to GitHub
+data/nepse_latest.csv
+data/top_opportunities.csv
+data/NABIL_with_indicators.csv
+data/cron.log
+
+# Keep the history folder structure but not the data
+data/history/*.csv
+
+# VS Code settings
+.vscode/
+
+# Mac files
+.DS_Store
