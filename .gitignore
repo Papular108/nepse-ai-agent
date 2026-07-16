@@ -23,3 +23,10 @@ data/history/*.csv
 
 # Mac files
 .DS_Store
+
+# Log files
+data/*.log
+data/collector.log
+
+# All CSV data files (we'll regenerate on cloud)
+data/*.csv
