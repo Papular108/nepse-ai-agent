@@ -30,3 +30,6 @@ data/collector.log
 
 # All CSV data files (we'll regenerate on cloud)
 data/*.csv
+
+# Keep the history directory but not its contents
+!data/history/.gitkeep

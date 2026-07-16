@@ -18,7 +18,7 @@ from pathlib import Path
 
 # Make sure Python can find our other modules
 sys.path.insert(0, str(Path(__file__).parent))
-
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from nepse_scraper import fetch_nepse_data
 from rich import print as rprint
 

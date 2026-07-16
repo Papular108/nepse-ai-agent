@@ -1,0 +1,44 @@
+name: Daily NEPSE Data Collection
+
+on:
+  schedule:
+    # Runs at 11:30 AM UTC = 5:15 PM Nepal Time (UTC+5:45)
+    # NEPSE closes at 3 PM Nepal time
+    # 0-4 = Sunday through Thursday (Nepal trading days)
+    - cron: '30 11 * * 0-4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-nepse-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect NEPSE data
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python src/daily_collector.py
+
+      - name: Commit collected data
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Actions Bot"
+          git add data/history/ || true
+          git diff --staged --quiet || git commit -m "Auto: NEPSE data collection $(date +'%Y-%m-%d')"
+          git push || true
