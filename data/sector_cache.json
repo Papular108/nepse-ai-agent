@@ -1,0 +1,418 @@
+{
+  "NABIL": {
+    "raw_sector": "Commercial Banks",
+    "sector": "Commercial Bank"
+  },
+  "AHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "APHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "AVYAN": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "BANDIPUR": {
+    "raw_sector": "Hotels And Tourism",
+    "sector": "Hotels & Tourism"
+  },
+  "BHCL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "BJHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "BNHC": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "CKHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "CREST": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "CSY": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "CYCL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "DHEL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "DLBS": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "DOLTI": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "DORDI": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "EHPL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "ENL": {
+    "raw_sector": "Investment",
+    "sector": "Investment"
+  },
+  "GCIL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "GMLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "GSY": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "HATHY": {
+    "raw_sector": "Investment",
+    "sector": "Investment"
+  },
+  "HFIN": {
+    "raw_sector": "Hotels And Tourism",
+    "sector": "Hotels & Tourism"
+  },
+  "HIMSTAR": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "HLBSL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "HLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "JBLB": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "JHAPA": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "JSLBB": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "KAHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "KBSH": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "KHPL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "KSY": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "LLBS": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "MABEL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "MBJC": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "MBLEF": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "MCHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "MERO": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "MHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "MKCL": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "MKJC": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "MLBBL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "MLBS": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "MLBSL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "NIBLGF": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "NICFC": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "NICLBSL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "NIFRAGED": {
+    "raw_sector": "Corporate Debenture",
+    "sector": "Corporate Debenture"
+  },
+  "NMFBS": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "NMIC": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "NMLBBL": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "NRM": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "NSY": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "NWCL": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "OMPL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "PCIL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "PHCL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "PMLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "PRIN": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "PURE": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "RAWA": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "RBCL": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "RHGCL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "RLEL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "RNLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "RSDC": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "RSML": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "RSY": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "SABBL": {
+    "raw_sector": "Development Bank Limited",
+    "sector": "Development Bank Limited"
+  },
+  "SADBL": {
+    "raw_sector": "Development Bank Limited",
+    "sector": "Development Bank Limited"
+  },
+  "SAGAR": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "SAGF": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "SAIL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "SALICO": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "SANVI": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SARBTM": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "SFEF": {
+    "raw_sector": "Mutual Fund",
+    "sector": "Mutual Fund"
+  },
+  "SGHC": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SGHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SHINED": {
+    "raw_sector": "Corporate Debenture",
+    "sector": "Corporate Debenture"
+  },
+  "SIPD": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SKHEL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SKHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SMH": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SMHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SMJC": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SNLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "SNORL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SOHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "SONA": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "SOPL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "SPIL": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "SRLI": {
+    "raw_sector": "Life Insurance",
+    "sector": "Life Insurance"
+  },
+  "SWASTIK": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "SYPNL": {
+    "raw_sector": "Manufacturing And Processing",
+    "sector": "Manufacturing"
+  },
+  "TPKHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "TTL": {
+    "raw_sector": "Others",
+    "sector": "Others"
+  },
+  "UAIL": {
+    "raw_sector": "Non-Life Insurance",
+    "sector": "Non-Life Insurance"
+  },
+  "UNHPL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "UNLB": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "VLUCL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  },
+  "WNLB": {
+    "raw_sector": "Microfinance",
+    "sector": "Microfinance"
+  },
+  "YMHL": {
+    "raw_sector": "Hydro Power",
+    "sector": "Hydropower"
+  }
+}
